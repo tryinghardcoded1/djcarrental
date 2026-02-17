@@ -1,0 +1,17 @@
+{
+  "name": "dj-auto-rental",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'No build step required for Babel Standalone'",
+    "start": "serve"
+  },
+  "dependencies": {
+    "lucide-react": "0.300.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
